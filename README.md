@@ -65,9 +65,15 @@ and randomly subsampled the clothes class to 1,000 images, giving 11,584 images
 label). The scripts expect the images at `garbage_classification_binary/recycling/` and
 `garbage_classification_binary/trash/`, with the file names in `labels.csv`.
 
-**TODO: add the Google Drive link to our exact `garbage_classification_binary` folder here.**
-Download it and unzip it into the repository root so that `garbage_classification_binary/` contains
-`labels.csv`, `recycling/`, and `trash/`.
+**Download our exact image folder (143 MB):**
+https://drive.google.com/file/d/1boKEuJyHriPH1wHnqZv3kRrZLRMypcuK/view?usp=sharing
+
+Unzip it into the repository root so that `garbage_classification_binary/` contains `labels.csv`,
+`recycling/`, and `trash/`:
+
+```bash
+unzip garbage_classification_binary.zip
+```
 
 ## Reproducing every result
 
