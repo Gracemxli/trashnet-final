@@ -1,0 +1,297 @@
+{
+  "config": {
+    "name": "frozen",
+    "splits_dir": "splits",
+    "image_root": "garbage_classification_binary",
+    "arch": "resnet18",
+    "scratch": false,
+    "unfreeze": 0,
+    "head_epochs": 15,
+    "head_lr": 0.001,
+    "epochs": 12,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "patience": 4,
+    "augment": false,
+    "img_size": 224,
+    "batch_size": 64,
+    "target_precision": 0.9,
+    "seed": 0,
+    "workers": 6,
+    "runs_dir": "runs",
+    "final": false,
+    "force": false
+  },
+  "device": "mps",
+  "n_params": 11177025,
+  "n_trainable_params_last_stage": 513,
+  "best_stage": "A",
+  "best_epoch": 15,
+  "train_minutes": 7.5,
+  "threshold": 0.2127,
+  "history": [
+    {
+      "stage": "A",
+      "epoch": 1,
+      "train_loss": 0.341,
+      "train_acc": 0.8687,
+      "dev_loss": 0.2364,
+      "dev_acc": 0.9188,
+      "dev_ap": 0.9762,
+      "minutes": 0.9
+    },
+    {
+      "stage": "A",
+      "epoch": 2,
+      "train_loss": 0.1987,
+      "train_acc": 0.9361,
+      "dev_loss": 0.1898,
+      "dev_acc": 0.9326,
+      "dev_ap": 0.9827,
+      "minutes": 1.4
+    },
+    {
+      "stage": "A",
+      "epoch": 3,
+      "train_loss": 0.1653,
+      "train_acc": 0.946,
+      "dev_loss": 0.1703,
+      "dev_acc": 0.9355,
+      "dev_ap": 0.9849,
+      "minutes": 2.0
+    },
+    {
+      "stage": "A",
+      "epoch": 4,
+      "train_loss": 0.1493,
+      "train_acc": 0.9502,
+      "dev_loss": 0.1588,
+      "dev_acc": 0.9407,
+      "dev_ap": 0.9863,
+      "minutes": 2.5
+    },
+    {
+      "stage": "A",
+      "epoch": 5,
+      "train_loss": 0.1375,
+      "train_acc": 0.9531,
+      "dev_loss": 0.1519,
+      "dev_acc": 0.9424,
+      "dev_ap": 0.9871,
+      "minutes": 2.9
+    },
+    {
+      "stage": "A",
+      "epoch": 6,
+      "train_loss": 0.1302,
+      "train_acc": 0.9557,
+      "dev_loss": 0.149,
+      "dev_acc": 0.9447,
+      "dev_ap": 0.9876,
+      "minutes": 3.4
+    },
+    {
+      "stage": "A",
+      "epoch": 7,
+      "train_loss": 0.1257,
+      "train_acc": 0.9589,
+      "dev_loss": 0.145,
+      "dev_acc": 0.9476,
+      "dev_ap": 0.9883,
+      "minutes": 3.8
+    },
+    {
+      "stage": "A",
+      "epoch": 8,
+      "train_loss": 0.1198,
+      "train_acc": 0.9588,
+      "dev_loss": 0.1421,
+      "dev_acc": 0.9442,
+      "dev_ap": 0.9886,
+      "minutes": 4.3
+    },
+    {
+      "stage": "A",
+      "epoch": 9,
+      "train_loss": 0.1168,
+      "train_acc": 0.9602,
+      "dev_loss": 0.1394,
+      "dev_acc": 0.9493,
+      "dev_ap": 0.9888,
+      "minutes": 4.8
+    },
+    {
+      "stage": "A",
+      "epoch": 10,
+      "train_loss": 0.1132,
+      "train_acc": 0.9599,
+      "dev_loss": 0.1403,
+      "dev_acc": 0.9453,
+      "dev_ap": 0.9891,
+      "minutes": 5.2
+    },
+    {
+      "stage": "A",
+      "epoch": 11,
+      "train_loss": 0.1106,
+      "train_acc": 0.9609,
+      "dev_loss": 0.136,
+      "dev_acc": 0.9505,
+      "dev_ap": 0.9894,
+      "minutes": 5.7
+    },
+    {
+      "stage": "A",
+      "epoch": 12,
+      "train_loss": 0.107,
+      "train_acc": 0.9623,
+      "dev_loss": 0.1333,
+      "dev_acc": 0.9493,
+      "dev_ap": 0.9896,
+      "minutes": 6.1
+    },
+    {
+      "stage": "A",
+      "epoch": 13,
+      "train_loss": 0.1059,
+      "train_acc": 0.9637,
+      "dev_loss": 0.1339,
+      "dev_acc": 0.9499,
+      "dev_ap": 0.9896,
+      "minutes": 6.6
+    },
+    {
+      "stage": "A",
+      "epoch": 14,
+      "train_loss": 0.1028,
+      "train_acc": 0.9656,
+      "dev_loss": 0.1315,
+      "dev_acc": 0.9499,
+      "dev_ap": 0.9897,
+      "minutes": 7.1
+    },
+    {
+      "stage": "A",
+      "epoch": 15,
+      "train_loss": 0.1016,
+      "train_acc": 0.965,
+      "dev_loss": 0.1307,
+      "dev_acc": 0.9505,
+      "dev_ap": 0.9898,
+      "minutes": 7.5
+    }
+  ],
+  "dev": {
+    "majority": {
+      "threshold": 0.5,
+      "accuracy": 0.5037,
+      "trash_precision": 0.0,
+      "trash_recall": 0.0,
+      "trash_f1": 0.0,
+      "recycling_precision": 0.5037,
+      "recycling_recall": 1.0,
+      "recycling_f1": 0.67
+    },
+    "thr_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.9505,
+      "trash_precision": 0.9491,
+      "trash_recall": 0.9513,
+      "trash_f1": 0.9502,
+      "recycling_precision": 0.9519,
+      "recycling_recall": 0.9497,
+      "recycling_f1": 0.9508
+    },
+    "thr_tuned": {
+      "threshold": 0.2127,
+      "accuracy": 0.9349,
+      "trash_precision": 0.9771,
+      "trash_recall": 0.8898,
+      "trash_f1": 0.9314,
+      "recycling_precision": 0.9002,
+      "recycling_recall": 0.9794,
+      "recycling_f1": 0.9381
+    },
+    "average_precision": 0.9898,
+    "threshold_sweep": [
+      {
+        "threshold": 0.3,
+        "accuracy": 0.9419,
+        "recycling_precision": 0.9188,
+        "recycling_recall": 0.9703
+      },
+      {
+        "threshold": 0.4,
+        "accuracy": 0.9499,
+        "recycling_precision": 0.9388,
+        "recycling_recall": 0.9634
+      },
+      {
+        "threshold": 0.5,
+        "accuracy": 0.9505,
+        "recycling_precision": 0.9519,
+        "recycling_recall": 0.9497
+      },
+      {
+        "threshold": 0.6,
+        "accuracy": 0.9511,
+        "recycling_precision": 0.9614,
+        "recycling_recall": 0.9406
+      },
+      {
+        "threshold": 0.7,
+        "accuracy": 0.9407,
+        "recycling_precision": 0.9662,
+        "recycling_recall": 0.9143
+      },
+      {
+        "threshold": 0.8,
+        "accuracy": 0.9326,
+        "recycling_precision": 0.9785,
+        "recycling_recall": 0.8857
+      },
+      {
+        "threshold": 0.9,
+        "accuracy": 0.909,
+        "recycling_precision": 0.9891,
+        "recycling_recall": 0.8286
+      }
+    ],
+    "per_class_accuracy": {
+      "thr_0.5": {
+        "battery": 0.8776,
+        "biological": 0.9871,
+        "brown-glass": 0.9785,
+        "cardboard": 0.9643,
+        "clothes": 0.9533,
+        "green-glass": 0.9688,
+        "metal": 0.9286,
+        "paper": 0.9337,
+        "plastic": 0.9259,
+        "shoes": 0.9801,
+        "trash": 0.9174,
+        "white-glass": 0.9664
+      },
+      "thr_tuned": {
+        "battery": 0.7483,
+        "biological": 0.9226,
+        "brown-glass": 0.9892,
+        "cardboard": 0.9786,
+        "clothes": 0.9133,
+        "green-glass": 1.0,
+        "metal": 0.9683,
+        "paper": 0.9639,
+        "plastic": 0.9704,
+        "shoes": 0.9535,
+        "trash": 0.8257,
+        "white-glass": 1.0
+      }
+    }
+  },
+  "inference": {
+    "cpu_ms_per_image_batch1": 17.15,
+    "cpu_images_per_sec_batch64": 46.8,
+    "mps_ms_per_image_batch1": 2.97,
+    "mps_images_per_sec_batch64": 399.9
+  }
+}

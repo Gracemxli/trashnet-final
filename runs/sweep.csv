@@ -1,0 +1,10 @@
+name,arch,pretrained,unfreeze,augment,head_epochs,head_lr,lr,weight_decay,best,dev_ap,dev_acc_0.5,threshold,dev_rec_P_tuned,dev_rec_R_tuned,train_minutes
+frozen,resnet18,True,0,False,15,0.001,0.0001,0.0001,A15,0.9898,0.9505,0.2127,0.9002,0.9794,7.5
+ft_u1_lr1e-4,resnet18,True,1,True,3,0.001,0.0001,0.0001,B9,0.9992,0.985,0.0104,0.9211,1.0,10.1
+ft_u2_lr1e-4,resnet18,True,2,True,3,0.001,0.0001,0.0001,B6,0.9992,0.9839,0.0136,0.9201,1.0,10.9
+ft_u5_lr1e-4,resnet18,True,5,True,3,0.001,0.0001,0.0001,B9,0.9992,0.9833,0.0288,0.9348,0.9989,19.9
+ft_u2_lr3e-5,resnet18,True,2,True,3,0.001,3e-05,0.0001,B9,0.999,0.9793,0.0309,0.9153,1.0,11.8
+ft_u2_lr3e-4,resnet18,True,2,True,3,0.001,0.0003,0.0001,B10,0.999,0.9839,0.0149,0.9182,1.0,11.8
+ft_u2_noaug,resnet18,True,2,False,3,0.001,0.0001,0.0001,B9,0.9989,0.9839,0.0072,0.9277,0.9977,14.4
+scratch,resnet18,False,5,True,0,0.001,0.001,0.0001,B25,0.9336,0.8515,0.7182,0.9008,0.7783,40.9
+mobilenet_u2,mobilenet_v2,True,2,True,3,0.001,0.0001,0.0001,B10,0.9992,0.9873,0.0048,0.9048,0.9989,17.2

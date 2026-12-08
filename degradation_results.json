@@ -1,0 +1,418 @@
+{
+  "split": "test",
+  "cnn_run": "runs/ft_u1_lr1e-4",
+  "levels": {
+    "blur": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "low_res": [
+      96,
+      48,
+      24
+    ],
+    "jpeg": [
+      30,
+      15,
+      5
+    ],
+    "noise": [
+      10,
+      25,
+      50
+    ],
+    "dark": [
+      0.6,
+      0.4,
+      0.2
+    ],
+    "color_cast": [
+      0.1,
+      0.2,
+      0.35
+    ]
+  },
+  "results": [
+    {
+      "model": "Logistic regression",
+      "condition": "clean",
+      "kind": "clean",
+      "level": 0,
+      "ap": 0.8736,
+      "acc_0.5": 0.786,
+      "rec_precision_tuned": 0.8851,
+      "rec_recall_tuned": 0.5897
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "clean",
+      "kind": "clean",
+      "level": 0,
+      "ap": 0.9987,
+      "acc_0.5": 0.9873,
+      "rec_precision_tuned": 0.983,
+      "rec_recall_tuned": 0.9909
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "blur_1",
+      "kind": "blur",
+      "level": 1,
+      "ap": 0.87,
+      "acc_0.5": 0.7877,
+      "rec_precision_tuned": 0.8733,
+      "rec_recall_tuned": 0.5909
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "blur_1",
+      "kind": "blur",
+      "level": 1,
+      "ap": 0.998,
+      "acc_0.5": 0.9787,
+      "rec_precision_tuned": 0.985,
+      "rec_recall_tuned": 0.976
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "blur_2",
+      "kind": "blur",
+      "level": 2,
+      "ap": 0.8709,
+      "acc_0.5": 0.7814,
+      "rec_precision_tuned": 0.8639,
+      "rec_recall_tuned": 0.624
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "blur_2",
+      "kind": "blur",
+      "level": 2,
+      "ap": 0.994,
+      "acc_0.5": 0.9568,
+      "rec_precision_tuned": 0.9731,
+      "rec_recall_tuned": 0.9497
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "blur_3",
+      "kind": "blur",
+      "level": 3,
+      "ap": 0.8568,
+      "acc_0.5": 0.7572,
+      "rec_precision_tuned": 0.8299,
+      "rec_recall_tuned": 0.6526
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "blur_3",
+      "kind": "blur",
+      "level": 3,
+      "ap": 0.9585,
+      "acc_0.5": 0.8619,
+      "rec_precision_tuned": 0.9333,
+      "rec_recall_tuned": 0.8
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "low_res_1",
+      "kind": "low_res",
+      "level": 1,
+      "ap": 0.8717,
+      "acc_0.5": 0.7911,
+      "rec_precision_tuned": 0.8798,
+      "rec_recall_tuned": 0.6023
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "low_res_1",
+      "kind": "low_res",
+      "level": 1,
+      "ap": 0.9974,
+      "acc_0.5": 0.9695,
+      "rec_precision_tuned": 0.9859,
+      "rec_recall_tuned": 0.9566
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "low_res_2",
+      "kind": "low_res",
+      "level": 2,
+      "ap": 0.8702,
+      "acc_0.5": 0.7773,
+      "rec_precision_tuned": 0.8618,
+      "rec_recall_tuned": 0.6411
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "low_res_2",
+      "kind": "low_res",
+      "level": 2,
+      "ap": 0.9904,
+      "acc_0.5": 0.9108,
+      "rec_precision_tuned": 0.9866,
+      "rec_recall_tuned": 0.8423
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "low_res_3",
+      "kind": "low_res",
+      "level": 3,
+      "ap": 0.8535,
+      "acc_0.5": 0.7566,
+      "rec_precision_tuned": 0.8133,
+      "rec_recall_tuned": 0.6869
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "low_res_3",
+      "kind": "low_res",
+      "level": 3,
+      "ap": 0.91,
+      "acc_0.5": 0.7745,
+      "rec_precision_tuned": 0.9065,
+      "rec_recall_tuned": 0.6423
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "jpeg_1",
+      "kind": "jpeg",
+      "level": 1,
+      "ap": 0.8743,
+      "acc_0.5": 0.7791,
+      "rec_precision_tuned": 0.8978,
+      "rec_recall_tuned": 0.552
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "jpeg_1",
+      "kind": "jpeg",
+      "level": 1,
+      "ap": 0.9981,
+      "acc_0.5": 0.9787,
+      "rec_precision_tuned": 0.9817,
+      "rec_recall_tuned": 0.9806
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "jpeg_2",
+      "kind": "jpeg",
+      "level": 2,
+      "ap": 0.8416,
+      "acc_0.5": 0.752,
+      "rec_precision_tuned": 0.8426,
+      "rec_recall_tuned": 0.5566
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "jpeg_2",
+      "kind": "jpeg",
+      "level": 2,
+      "ap": 0.9968,
+      "acc_0.5": 0.9707,
+      "rec_precision_tuned": 0.9803,
+      "rec_recall_tuned": 0.9657
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "jpeg_3",
+      "kind": "jpeg",
+      "level": 3,
+      "ap": 0.7739,
+      "acc_0.5": 0.7048,
+      "rec_precision_tuned": 0.7384,
+      "rec_recall_tuned": 0.616
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "jpeg_3",
+      "kind": "jpeg",
+      "level": 3,
+      "ap": 0.9361,
+      "acc_0.5": 0.8452,
+      "rec_precision_tuned": 0.8547,
+      "rec_recall_tuned": 0.84
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "noise_1",
+      "kind": "noise",
+      "level": 1,
+      "ap": 0.8393,
+      "acc_0.5": 0.7537,
+      "rec_precision_tuned": 0.888,
+      "rec_recall_tuned": 0.3623
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "noise_1",
+      "kind": "noise",
+      "level": 1,
+      "ap": 0.9967,
+      "acc_0.5": 0.9753,
+      "rec_precision_tuned": 0.9653,
+      "rec_recall_tuned": 0.9863
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "noise_2",
+      "kind": "noise",
+      "level": 2,
+      "ap": 0.8143,
+      "acc_0.5": 0.7066,
+      "rec_precision_tuned": 0.929,
+      "rec_recall_tuned": 0.1943
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "noise_2",
+      "kind": "noise",
+      "level": 2,
+      "ap": 0.9874,
+      "acc_0.5": 0.9407,
+      "rec_precision_tuned": 0.9429,
+      "rec_recall_tuned": 0.944
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "noise_3",
+      "kind": "noise",
+      "level": 3,
+      "ap": 0.7894,
+      "acc_0.5": 0.6876,
+      "rec_precision_tuned": 0.91,
+      "rec_recall_tuned": 0.104
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "noise_3",
+      "kind": "noise",
+      "level": 3,
+      "ap": 0.9404,
+      "acc_0.5": 0.8423,
+      "rec_precision_tuned": 0.8898,
+      "rec_recall_tuned": 0.784
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "dark_1",
+      "kind": "dark",
+      "level": 1,
+      "ap": 0.8494,
+      "acc_0.5": 0.7762,
+      "rec_precision_tuned": 0.8551,
+      "rec_recall_tuned": 0.6069
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "dark_1",
+      "kind": "dark",
+      "level": 1,
+      "ap": 0.9986,
+      "acc_0.5": 0.9862,
+      "rec_precision_tuned": 0.9863,
+      "rec_recall_tuned": 0.984
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "dark_2",
+      "kind": "dark",
+      "level": 2,
+      "ap": 0.8491,
+      "acc_0.5": 0.7445,
+      "rec_precision_tuned": 0.902,
+      "rec_recall_tuned": 0.4103
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "dark_2",
+      "kind": "dark",
+      "level": 2,
+      "ap": 0.998,
+      "acc_0.5": 0.9776,
+      "rec_precision_tuned": 0.9872,
+      "rec_recall_tuned": 0.9714
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "dark_3",
+      "kind": "dark",
+      "level": 3,
+      "ap": 0.8288,
+      "acc_0.5": 0.6858,
+      "rec_precision_tuned": 0.9339,
+      "rec_recall_tuned": 0.2583
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "dark_3",
+      "kind": "dark",
+      "level": 3,
+      "ap": 0.9911,
+      "acc_0.5": 0.9338,
+      "rec_precision_tuned": 0.9777,
+      "rec_recall_tuned": 0.9029
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "color_cast_1",
+      "kind": "color_cast",
+      "level": 1,
+      "ap": 0.8543,
+      "acc_0.5": 0.7687,
+      "rec_precision_tuned": 0.885,
+      "rec_recall_tuned": 0.4926
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "color_cast_1",
+      "kind": "color_cast",
+      "level": 1,
+      "ap": 0.9985,
+      "acc_0.5": 0.9833,
+      "rec_precision_tuned": 0.972,
+      "rec_recall_tuned": 0.992
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "color_cast_2",
+      "kind": "color_cast",
+      "level": 2,
+      "ap": 0.8425,
+      "acc_0.5": 0.7566,
+      "rec_precision_tuned": 0.8591,
+      "rec_recall_tuned": 0.4949
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "color_cast_2",
+      "kind": "color_cast",
+      "level": 2,
+      "ap": 0.998,
+      "acc_0.5": 0.9799,
+      "rec_precision_tuned": 0.9612,
+      "rec_recall_tuned": 0.992
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "color_cast_3",
+      "kind": "color_cast",
+      "level": 3,
+      "ap": 0.8381,
+      "acc_0.5": 0.752,
+      "rec_precision_tuned": 0.8806,
+      "rec_recall_tuned": 0.4297
+    },
+    {
+      "model": "ResNet-18",
+      "condition": "color_cast_3",
+      "kind": "color_cast",
+      "level": 3,
+      "ap": 0.9969,
+      "acc_0.5": 0.9678,
+      "rec_precision_tuned": 0.9474,
+      "rec_recall_tuned": 0.9886
+    }
+  ]
+}
